@@ -1,0 +1,9 @@
+{
+  "value": [
+    {"id_solicitud": "S-1001", "cliente": "Empresa Andes SpA", "servicio": "Internet Dedicado", "estado": "PENDIENTE", "fecha_solicitud": "2026-07-01"},
+    {"ID_SOLICITUD": "S-1002", "CLIENTE": "Logística Sur Ltda", "SERVICIO": "Telefonía IP", "ESTADO": "APROBADA", "FECHA_SOLICITUD": "2026-07-02"},
+    {"id_solicitud ": "S-1003", "cliente": "Minera Norte SA", "servicio": "VPN MPLS", "estado": "PENDIENTE", "fecha_solicitud": "2026-07-03"},
+    {"id_solicitud": "", "cliente": "Registro Corrupto", "servicio": "??", "estado": "PENDIENTE", "fecha_solicitud": "2026-07-03"},
+    {"id_solicitud": "S-1004", "cliente": "Retail Centro", "servicio": "Internet Dedicado", "estado": null, "fecha_solicitud": "2026-07-04"}
+  ]
+}
